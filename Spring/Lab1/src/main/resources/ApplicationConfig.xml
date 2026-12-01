@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+    <bean id="studentService"
+          class="com.doaatawfik.StudentService">
+        <constructor-arg ref="studentRepo_1"/>
+    </bean>
+
+    <bean id="studentRepo_1" name="repo1" scope="prototype" primary="true"
+          class="com.doaatawfik.StudentRepo" >
+
+    </bean>
+
+    <bean id="studentRepo_2" name="repo2"
+          class="com.doaatawfik.StudentRepo">
+    </bean>
+
+</beans>

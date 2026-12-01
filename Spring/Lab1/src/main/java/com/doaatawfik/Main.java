@@ -3,6 +3,7 @@ import com.doaatawfik.StudentRepo;
 import com.doaatawfik.StudentService;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 void main() {
 
@@ -30,5 +31,13 @@ void main() {
     StudentRepo r1 = annotationCTX.getBean(StudentRepo.class);
 
     System.out.println(r1);
+
+//  4) XML Configuration
+
+    ApplicationContext xmlCTX = new ClassPathXmlApplicationContext("ApplicationConfig.xml");
+
+    System.out.println("XML Configuration test");
+    StudentRepo repo2 = xmlCTX.getBean(StudentRepo.class);
+    System.out.println(repo2);
 
 }
