@@ -14,8 +14,4 @@
 
     </bean>
 
-    <bean id="studentRepo_2" name="repo2"
-          class="com.doaatawfik.StudentRepo">
-    </bean>
-
 </beans>

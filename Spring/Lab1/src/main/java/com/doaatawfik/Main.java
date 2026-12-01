@@ -38,6 +38,14 @@ void main() {
 
     System.out.println("XML Configuration test");
     StudentRepo repo2 = xmlCTX.getBean(StudentRepo.class);
-    System.out.println(repo2);
+    StudentService service2 = xmlCTX.getBean(StudentService.class);
+
+    System.out.println("Singleton depend on prototype");
+    System.out.println(service2);
+    System.out.println("service repo: " + service2.getStudentRepo());
+    System.out.println("service repo: " + service2.getStudentRepo()); // should have same as above because service itself is singleton and has one ref to repo
+
+    System.out.println("repo bean: " + repo2);
+
 
 }
