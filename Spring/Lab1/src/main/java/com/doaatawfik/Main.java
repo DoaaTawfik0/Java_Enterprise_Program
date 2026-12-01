@@ -25,4 +25,10 @@ void main() {
     System.out.println(repo);
     System.out.println(service.getStudentRepo());
 
+//  3) use 'primary to solve issue of 2 qualifying beans'
+    System.out.println("Primary test");
+    StudentRepo r1 = annotationCTX.getBean(StudentRepo.class);
+
+    System.out.println(r1);
+
 }
