@@ -1,9 +1,9 @@
 package com.doaatawfik;
 
-import lombok.RequiredArgsConstructor;
+import lombok.AllArgsConstructor;
 
-@RequiredArgsConstructor
+@AllArgsConstructor
 public class Student {
-    private final int id;
-    private final String name;
+    private int id;
+    private String name;
 }
