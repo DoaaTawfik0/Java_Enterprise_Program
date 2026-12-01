@@ -1,9 +1,5 @@
 package com.doaatawfik;
 
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Repository;
-
-@Repository
-@RequiredArgsConstructor
+//@Repository
 public class StudentRepo {
 }
