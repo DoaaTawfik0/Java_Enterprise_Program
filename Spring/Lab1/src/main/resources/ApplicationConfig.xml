@@ -4,13 +4,18 @@
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 
+    <bean id="studentController"
+          class="com.doaatawfik.StudentController">
+        <constructor-arg ref="studentService"/>
+    </bean>
+
     <bean id="studentService"
           class="com.doaatawfik.StudentService">
         <constructor-arg ref="studentRepo_1"/>
     </bean>
 
     <bean id="studentRepo_1" name="repo1" scope="prototype" primary="true"
-          class="com.doaatawfik.StudentRepo" >
+          class="com.doaatawfik.StudentRepo">
     </bean>
 
 </beans>

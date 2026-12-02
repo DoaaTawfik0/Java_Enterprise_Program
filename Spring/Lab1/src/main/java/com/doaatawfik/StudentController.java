@@ -10,7 +10,7 @@ import org.springframework.context.ApplicationContext;
 import org.springframework.context.ApplicationContextAware;
 import org.springframework.stereotype.Controller;
 
-@Controller
+//@Controller
 public class StudentController implements BeanNameAware, ApplicationContextAware {
 
     @Getter
