@@ -9,15 +9,16 @@ import org.springframework.stereotype.Controller;
 //@RequiredArgsConstructor
 public class TaskController {
     @Getter
-    private final TaskService taskService;
 
-//    @Autowired
-    public TaskController(TaskService taskService) {
+    private TaskService taskService;
+
+    @Autowired
+    public TaskController(@Autowired(required = false) TaskService taskService) {
         this.taskService = taskService;
-        System.out.println("controller 1: " + taskService);
     }
 
-    public TaskController() {
+    //    @Autowired
+    public TaskController(String text, TaskService taskService) {
         this.taskService = new TaskService();
         System.out.println("controller 2: " + taskService);
     }
