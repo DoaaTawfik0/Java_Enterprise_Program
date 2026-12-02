@@ -11,7 +11,6 @@
 
     <bean id="studentRepo_1" name="repo1" scope="prototype" primary="true"
           class="com.doaatawfik.StudentRepo" >
-
     </bean>
 
 </beans>
