@@ -1,6 +1,8 @@
 package com.doaatawfik;
 
 
+import jakarta.annotation.PostConstruct;
+import jakarta.annotation.PreDestroy;
 import lombok.Getter;
 import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.BeanNameAware;
@@ -26,5 +28,15 @@ public class StudentController implements BeanNameAware, ApplicationContextAware
     @Override
     public void setApplicationContext(ApplicationContext applicationContext) throws BeansException {
         System.out.println("Controller ApplicationContext: " + applicationContext);
+    }
+
+    @PostConstruct
+    public void postConstruct() {
+        System.out.println("Controller postConstruct");
+    }
+
+    @PreDestroy
+    public void preDestroy() {
+        System.out.println("Controller preDestroy");
     }
 }
